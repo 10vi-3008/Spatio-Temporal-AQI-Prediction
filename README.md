@@ -57,10 +57,3 @@ pip install pandas numpy matplotlib statsmodels scikit-learn jupyter
 jupyter notebook Untitled3.ipynb
 ```
 
-## Limitations and next steps
-
-- Keep ARMA coefficients fixed from the training set when scoring the test set (`arma_fit.apply(full_residual)`).
-- Evaluate multi-step forecasts. The notebook generates a 168-hour forecast but does not score it.
-- Compare against a persistence baseline (next hour = current hour).
-- Align the forecast time index with the original timestamps, since dropping missing rows can shift the seasonal terms.
-- Extend to multiple stations and predict at unmonitored locations.
